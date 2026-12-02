@@ -45,7 +45,7 @@
   {
    "name": "johannes_2021_mood",
    "instrument": "Short mood scale (Wilhelm & Schoebi, 2007), six bipolar items, plus a depressed-happy item added by the authors",
-   "description": "Experience sampling, 8 prompts a day between 09:00 and 21:00 for 5 working days, 77 Dutch undergraduate students: seven bipolar mood items after 'At this moment, I feel:' (tired-awake, content-discontent, agitated-calm, full of energy-without energy, unwell-well, relaxed-tense, depressed-happy). 1..7; discontent, without_energy and tense run towards the negative pole.",
+   "description": "Experience sampling, 8 prompts a day between 09:00 and 21:00 for 5 working days, 77 Dutch undergraduate students (76 in this table; see Notes): seven bipolar mood items after 'At this moment, I feel:' (tired-awake, content-discontent, agitated-calm, full of energy-without energy, unwell-well, relaxed-tense, depressed-happy). 1..7; discontent, without_energy and tense run towards the negative pole.",
    "items": [
     {
      "column": "awake",
